@@ -1,0 +1,53 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing:content-box;
+}
+body{
+    width:100vw;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#div{
+    width:700px;
+    height:400px;
+    margin:auto;
+    /* background-color: pink; */
+}
+#container{
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    grid-template-rows:125px 125px 125px;
+    gap:2%;
+    
+
+}
+#one{
+    grid-row: 1 / span 3;
+    background-color: green;
+}
+#two{
+    grid-column: 2 / span 2 ;
+    background-color: green;
+}
+#three{
+    background-color: red;
+}
+#four{
+    background-color: yellow;
+}
+#five{
+    background-color: red;
+}
+#six{
+    grid-row: span 2;
+    background-color: green;
+}
+#seven{
+    background-color: red;
+}
+#eight{
+    background-color: yellow;
+}
